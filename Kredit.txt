@@ -1,0 +1,10 @@
+Explore Bogor 3.1
+Pengembang • Tohir Solehudin
+Peta © kontributor OpenStreetMap (ODbL) https://www.openstreetmap.org/copyright
+Elevasi • Terrain Tiles / SRTM
+Aset 3D oleh chalidade, https://github.com/chalidade/character-3d
+Copyright (c) 2026 chalidade (https://github.com/chalidade/character-3d)
+Pemuda Detail, Mbak Bergo, Warung Bu Tini. Model, tekstur, rangka, dan material disesuaikan untuk game ini. Lisensi lengkap disertakan dalam LICENSE-chalidade.md.
+Ilustrasi orisinal untuk Explore Bogor dibuat dengan bantuan AI.
+Musik bawaan • komposisi orisinal dari proyek Bogor Country.
+Three.js dan pemetaan warna AgX memakai lisensi MIT. Lihat direktori lib.
